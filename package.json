@@ -1,0 +1,22 @@
+{
+  "name": "proyecto-k6-performance-stress",
+  "version": "1.0.0",
+  "description": "Proyecto de pruebas de Performance y Stress usando K6",
+  "main": "index.js",
+  "scripts": {
+    "test:performance": "k6 run --out json=results/performance-results.json scripts/performance-test.js",
+    "test:stress": "k6 run --out json=results/stress-results.json scripts/stress-test.js",
+    "test:all": "npm run test:performance && npm run test:stress"
+  },
+  "keywords": [
+    "k6",
+    "performance",
+    "stress",
+    "load-testing",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

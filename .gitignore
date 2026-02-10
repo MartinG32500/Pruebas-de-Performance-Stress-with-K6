@@ -1,0 +1,32 @@
+# Archivos de resultados de K6
+results/*.json
+results/*.html
+results/*.csv
+
+# Node modules (si usas npm)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporales
+*.tmp
+*.temp
+.cache/
+
+# K6 Cloud
+.k6-cloud/

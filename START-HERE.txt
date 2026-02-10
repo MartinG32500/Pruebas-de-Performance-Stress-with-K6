@@ -1,0 +1,173 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║          🚀 PROYECTO K6 - PRUEBAS DE PERFORMANCE Y STRESS 🚀          ║
+║                                                                        ║
+║                    ¡BIENVENIDO A TU PROYECTO!                         ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  👣 PRIMEROS PASOS (en este orden):                                   │
+└────────────────────────────────────────────────────────────────────────┘
+
+  1️⃣  INSTALAR K6
+      📁 Doble clic en: install-k6.bat
+      ⏱️  Tiempo: ~2-5 minutos
+      ✅ Verifica: Abre PowerShell y escribe: k6 version
+
+  2️⃣  LEER LA GUÍA RÁPIDA
+      📁 Abre: GUIA-RAPIDA.md
+      ⏱️  Tiempo: 5-10 minutos
+      💡 Te enseña todo lo básico
+
+  3️⃣  PERSONALIZAR TU URL
+      📁 Edita: scripts/performance-test.js
+      🔍 Busca: const BASE_URL = '...'
+      ✏️  Cambia: Por la URL de tu sistema
+
+  4️⃣  EJECUTAR TU PRIMER TEST
+      📁 Doble clic en: run-performance-test.bat
+      ⏱️  Tiempo: ~50 segundos
+      🎉 ¡Felicidades! Ya ejecutaste tu primer test
+
+  5️⃣  VER EL REPORTE
+      📁 Doble clic en: generate-html-reports.bat
+      📂 Ve a: results/
+      🌐 Abre: performance-report.html en tu navegador
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  📚 DOCUMENTACIÓN DISPONIBLE:                                          │
+└────────────────────────────────────────────────────────────────────────┘
+
+  📖 README.md              → Documentación completa del proyecto
+  🚀 GUIA-RAPIDA.md         → Inicio rápido (¡EMPIEZA AQUÍ!)
+  🔧 CONFIG-EXAMPLES.md     → Ejemplos de configuración avanzada
+  📂 ESTRUCTURA.md          → Cómo está organizado el proyecto
+  📋 TEST-LOG.md            → Para registrar tus tests
+  📜 CHANGELOG.md           → Historial de cambios
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  ⚡ EJECUTABLES RÁPIDOS:                                               │
+└────────────────────────────────────────────────────────────────────────┘
+
+  🏃 run-performance-test.bat    → Test de tiempos de respuesta (50 seg)
+  💥 run-stress-test.bat         → Test de saturación (4 min)
+  ⚡ run-all-tests.bat           → Ejecutar ambos tests (5 min)
+  📊 generate-html-reports.bat   → Crear reportes visuales
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  🎯 TIPOS DE TESTS INCLUIDOS:                                          │
+└────────────────────────────────────────────────────────────────────────┘
+
+  📊 PERFORMANCE TEST
+     • Mide tiempos de respuesta
+     • Simula 10 usuarios concurrentes
+     • Duración: 50 segundos
+     • Objetivo: Validar que responda rápido
+
+  💥 STRESS TEST
+     • Prueba de saturación
+     • Simula 0 → 150 usuarios progresivamente
+     • Duración: 4 minutos
+     • Objetivo: Encontrar el punto de quiebre
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  🎨 EJEMPLOS Y PLANTILLAS:                                             │
+└────────────────────────────────────────────────────────────────────────┘
+
+  📁 scripts/performance-test.js     → Test de performance
+  📁 scripts/stress-test.js          → Test de stress
+  📁 scripts/advanced-examples.js    → 10 ejemplos avanzados
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  ❓ ¿NECESITAS AYUDA?                                                  │
+└────────────────────────────────────────────────────────────────────────┘
+
+  1. Revisa GUIA-RAPIDA.md para problemas comunes
+  2. Revisa README.md para la documentación completa
+  3. Consulta CONFIG-EXAMPLES.md para configuraciones
+  4. Visita: https://k6.io/docs/ (documentación oficial)
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  🎓 FLUJO DE TRABAJO RECOMENDADO:                                      │
+└────────────────────────────────────────────────────────────────────────┘
+
+  DÍA 1: Configuración
+    └─ Instalar K6
+    └─ Personalizar URL
+    └─ Ejecutar test de prueba
+
+  DÍA 2: Baseline
+    └─ Ejecutar performance test
+    └─ Documentar resultados
+    └─ Esta es tu línea base
+
+  DÍA 3: Performance
+    └─ Ajustar cantidad de usuarios
+    └─ Comparar con baseline
+    └─ Validar tiempos
+
+  DÍA 4: Stress
+    └─ Ejecutar stress test
+    └─ Identificar punto de quiebre
+    └─ Documentar hallazgos
+
+  DÍA 5: Análisis
+    └─ Generar reportes HTML
+    └─ Analizar métricas
+    └─ Planificar optimizaciones
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  ⚠️  IMPORTANTE:                                                       │
+└────────────────────────────────────────────────────────────────────────┘
+
+  ⚠️  Los tests de STRESS generan ALTA CARGA en el servidor
+  ⚠️  Asegúrate de tener PERMISO antes de ejecutarlos
+  ⚠️  Preferentemente usa ambientes de TESTING, no PRODUCCIÓN
+  ⚠️  Monitorea el servidor mientras ejecutas tests pesados
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  🎯 MÉTRICAS CLAVE A OBSERVAR:                                         │
+└────────────────────────────────────────────────────────────────────────┘
+
+  ⏱️  http_req_duration     → Tiempo de respuesta (ideal < 500ms)
+  ❌ http_req_failed       → % de errores (ideal < 1%)
+  📈 http_reqs             → Requests totales
+  👥 vus                   → Usuarios virtuales activos
+  🚀 iterations            → Iteraciones completadas
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│  💡 TIPS FINALES:                                                      │
+└────────────────────────────────────────────────────────────────────────┘
+
+  ✅ Empieza con tests pequeños (5 usuarios)
+  ✅ Aumenta gradualmente la carga
+  ✅ Documenta TODOS tus tests en TEST-LOG.md
+  ✅ Compara resultados entre tests
+  ✅ No te desanimes si hay errores, ¡es para eso que probamos!
+
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║                        ¡FELICES PRUEBAS! 🎉                           ║
+║                                                                        ║
+║              Si tienes dudas, revisa GUIA-RAPIDA.md                   ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════════════
+  Versión: 1.0.0
+  Fecha: Febrero 2026
+  Creado con ❤️ para simplificar el testing de performance
+═══════════════════════════════════════════════════════════════════════════
